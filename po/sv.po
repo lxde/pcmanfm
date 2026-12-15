@@ -72,11 +72,11 @@ msgstr "<b>Text</b>"
 
 #: ../data/ui/desktop-pref.glade.h:9
 msgid "_Font of label text:"
-msgstr "Teckensnitt _för etiketttext:"
+msgstr "Teckensnitt för text under _ikonerna:"
 
 #: ../data/ui/desktop-pref.glade.h:10
 msgid "C_olor of label text:"
-msgstr "_Färg på etiketttext:"
+msgstr "Färg på text under _ikonerna:"
 
 #: ../data/ui/desktop-pref.glade.h:11
 msgid "Color of _shadow:"
@@ -134,7 +134,7 @@ msgstr "Ange skrivbordsmapp"
 
 #: ../data/ui/desktop-pref.glade.h:24
 msgid "_Open folders from desktop in new window"
-msgstr "_Öppna kataloger från skrivbordet i ett nytt fönster"
+msgstr "Ö_ppna kataloger från skrivbordet i ett nytt fönster"
 
 #: ../data/ui/desktop-pref.glade.h:25
 msgid "Ad_vanced"
@@ -191,7 +191,7 @@ msgstr "<b>Beteende</b>"
 #: ../data/ui/pref.glade.h:6
 #| msgid "_Open files with single click"
 msgid "_Open files with a single left-click"
-msgstr "_Öppna filer med ett vänsterklick"
+msgstr "Ö_ppna filer med ett vänsterklick"
 
 #: ../data/ui/pref.glade.h:7
 #| msgid "Delay of auto-selection in single click mode (0 to disable)"
@@ -203,7 +203,7 @@ msgstr ""
 #: ../data/ui/pref.glade.h:8
 #| msgid "_Open files with single click"
 msgid "O_pen files with a single middle-click"
-msgstr "Ö_ppna filer med ett mittenklick"
+msgstr "Öpp_na filer med ett mittenklick"
 
 #: ../data/ui/pref.glade.h:9
 msgid "Co_nfirm before deleting files"
@@ -290,7 +290,7 @@ msgstr "Storlek på små _ikoner:"
 
 #: ../data/ui/pref.glade.h:30
 msgid "Size of _thumbnails:"
-msgstr "Storlek på _tumnagelikoner:"
+msgstr "Storlek på _miniatyrbilder:"
 
 #: ../data/ui/pref.glade.h:31
 msgid "Size of side _pane icons:"
@@ -314,12 +314,11 @@ msgstr "<b>Användargränssnitt</b>"
 
 #: ../data/ui/pref.glade.h:36
 msgid "Us_e SI decimal prefixes instead of IEC binary prefixes"
-msgstr ""
-"Använd SI-pretfix för decimala enheter i stället för binära IEC-prefix"
+msgstr "Använd decimala SI-prefix i stället för binära IEC-prefix"
 
 #: ../data/ui/pref.glade.h:37
 msgid "Show _date as YYYY-MM-DD instead of in locale format"
-msgstr "Visa _datum som ÅÅÅÅ-MM-DD i stället för enligt lokal inställning"
+msgstr "Visa _datum som YYYY-MM-DD i stället för i lokalt format"
 
 #: ../data/ui/pref.glade.h:38
 msgid "Treat backup files as _hidden"
@@ -347,7 +346,7 @@ msgstr "Visa a_lltid flikfältet"
 
 #: ../data/ui/pref.glade.h:44
 msgid "_Maximum width of tab label:"
-msgstr "_Maximal bredd för fliketikett:"
+msgstr "_Maximal bredd på flikens text:"
 
 #. Use genitive case here, context is: width is XXX characters
 #: ../data/ui/pref.glade.h:46
@@ -360,11 +359,11 @@ msgstr "<b>Katalogträd</b>"
 
 #: ../data/ui/pref.glade.h:48
 msgid "Hide e_xpander on empty or locked folder"
-msgstr "Dölj e_xpanderare för tom eller låst katalog"
+msgstr "Dölj expanderingen för tomma eller låsta mappar"
 
 #: ../data/ui/pref.glade.h:49
 msgid "<b>Show in Places:</b>"
-msgstr "<b>Visa i Platser</b>"
+msgstr "<b>Visa i Platser:</b>"
 
 #: ../data/ui/pref.glade.h:50
 msgid "_Home Folder"
@@ -426,7 +425,7 @@ msgstr "_Radera valda"
 #: ../data/ui/pref.glade.h:64
 msgid "_Open mounted removable media in new tab instead of new window"
 msgstr ""
-"_Öppna monterade flyttbara medier i en ny flik i stället för i ett nytt "
+"Ö_ppna monterade flyttbara medier i en ny flik i stället för i ett nytt "
 "fönster"
 
 #: ../data/ui/pref.glade.h:65
@@ -499,8 +498,8 @@ msgid ""
 "If checked then use Startup Notify for application if another not stated explicitly.\n"
 "If unchecked then use Startup Notify only if that is defined for application."
 msgstr ""
-"Om detta väljs kommer notifiering vid programstart att användas om inget annat har angivits explicit.\n"
-"Om detta inte väljs kommer notifiering vid programstart endast att användas om det är angivet för programmet."
+"Om detta väljs används notifiering vid programstart om inget annat uttryckligen har angetts.\n"
+"Om detta inte väljs används notifiering vid programstart endast om det har angetts för programmet."
 
 #: ../data/ui/pref.glade.h:84
 msgid "D_efer test for content type on folder loading"
@@ -556,7 +555,7 @@ msgstr "Kompakt vy"
 
 #: ../data/ui/pref.glade.h:99
 msgid "Thumbnail view"
-msgstr "Tumnagelvy"
+msgstr "Miniatyrvy"
 
 #: ../data/ui/pref.glade.h:100
 msgid "Detailed list view"
@@ -879,7 +878,7 @@ msgstr "Öppna papperskorgen"
 
 #: ../src/main-win-ui.c:240
 msgid "Filesyste_m Root"
-msgstr "_Filsystemsrot"
+msgstr "Filsystemets _rot"
 
 #: ../src/main-win-ui.c:240
 msgid "Go fo filesystem root"
@@ -944,7 +943,7 @@ msgstr "Öppna aktuell mapp i _terminal"
 
 #: ../src/main-win-ui.c:252
 msgid "Fin_d Files..."
-msgstr "_Sök efter filer"
+msgstr "S_ök efter filer…"
 
 #: ../src/main-win-ui.c:252
 msgid "Open search dialog"
@@ -962,7 +961,7 @@ msgstr "Låt _filer och kataloger blandas"
 
 #: ../src/main-win-ui.c:275
 msgid "_Ignore Name Case"
-msgstr "_Ignorera skiftlägesskillnad"
+msgstr "_Ignorera skillnad mellan stora och små bokstäver"
 
 #: ../src/main-win-ui.c:277
 msgid "Sho_w Hidden"
@@ -1008,7 +1007,7 @@ msgstr "Visa status_fält"
 
 #: ../src/main-win-ui.c:289
 msgid "_Dual Pane Mode"
-msgstr "Dubbelvy"
+msgstr "Läge med två _paneler"
 
 #: ../src/main-win-ui.c:289
 msgid "Show two panels with folder views"
@@ -1028,7 +1027,7 @@ msgstr "_Kompakt vy"
 
 #: ../src/main-win-ui.c:298
 msgid "_Thumbnail View"
-msgstr "_Tumnagelvy"
+msgstr "_Miniatyrvy"
 
 #: ../src/main-win-ui.c:299
 msgid "Detailed _List View"
@@ -1156,7 +1155,7 @@ msgstr "Välj filter"
 
 #: ../src/main-win.c:2595
 msgid "Choose a new shell pattern to show files:"
-msgstr "Ange nytt skalmönster för att visa filer:"
+msgstr "Ange ett nytt skalmönster för att visa filer:"
 
 #. options only acceptable by first pcmanfm instance. These options are not
 #. passed through IPC
