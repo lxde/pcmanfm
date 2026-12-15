@@ -72,11 +72,11 @@ msgstr "<b>Text</b>"
 
 #: ../data/ui/desktop-pref.glade.h:9
 msgid "_Font of label text:"
-msgstr "Teckensnitt _för etiketttext:"
+msgstr "Teckensnitt _för text i etiketter:"
 
 #: ../data/ui/desktop-pref.glade.h:10
 msgid "C_olor of label text:"
-msgstr "_Färg på etiketttext:"
+msgstr "_Färg på text i etiketter:"
 
 #: ../data/ui/desktop-pref.glade.h:11
 msgid "Color of _shadow:"
@@ -134,7 +134,7 @@ msgstr "Ange skrivbordsmapp"
 
 #: ../data/ui/desktop-pref.glade.h:24
 msgid "_Open folders from desktop in new window"
-msgstr "_Öppna kataloger från skrivbordet i ett nytt fönster"
+msgstr "Ö_ppna kataloger från skrivbordet i ett nytt fönster"
 
 #: ../data/ui/desktop-pref.glade.h:25
 msgid "Ad_vanced"
@@ -191,7 +191,7 @@ msgstr "<b>Beteende</b>"
 #: ../data/ui/pref.glade.h:6
 #| msgid "_Open files with single click"
 msgid "_Open files with a single left-click"
-msgstr "_Öppna filer med ett vänsterklick"
+msgstr "Ö_ppna filer med ett vänsterklick"
 
 #: ../data/ui/pref.glade.h:7
 #| msgid "Delay of auto-selection in single click mode (0 to disable)"
@@ -318,7 +318,7 @@ msgstr "Använd decimala SI-prefix i stället för binära IEC-prefix"
 
 #: ../data/ui/pref.glade.h:37
 msgid "Show _date as YYYY-MM-DD instead of in locale format"
-msgstr "Visa _datum som ÅÅÅÅ-MM-DD i stället för i lokalt format"
+msgstr "Visa _datum som år-månad-dag i stället för i lokalt format"
 
 #: ../data/ui/pref.glade.h:38
 msgid "Treat backup files as _hidden"
@@ -359,11 +359,11 @@ msgstr "<b>Katalogträd</b>"
 
 #: ../data/ui/pref.glade.h:48
 msgid "Hide e_xpander on empty or locked folder"
-msgstr "Dölj ut_ökningsknappen för tomma eller låsta mappar"
+msgstr "Dölj knappen för att expandera tomma eller låsta mappar"
 
 #: ../data/ui/pref.glade.h:49
 msgid "<b>Show in Places:</b>"
-msgstr "<b>Visa i Platser</b>"
+msgstr "<b>Visa i Platser:</b>"
 
 #: ../data/ui/pref.glade.h:50
 msgid "_Home Folder"
@@ -425,7 +425,7 @@ msgstr "_Ta bort markerade"
 #: ../data/ui/pref.glade.h:64
 msgid "_Open mounted removable media in new tab instead of new window"
 msgstr ""
-"_Öppna monterade flyttbara medier i en ny flik i stället för i ett nytt "
+"Ö_ppna monterade flyttbara medier i en ny flik i stället för i ett nytt "
 "fönster"
 
 #: ../data/ui/pref.glade.h:65
@@ -943,7 +943,7 @@ msgstr "Öppna aktuell mapp i _terminal"
 
 #: ../src/main-win-ui.c:252
 msgid "Fin_d Files..."
-msgstr "_Sök efter filer"
+msgstr "S_ök efter filer…"
 
 #: ../src/main-win-ui.c:252
 msgid "Open search dialog"
@@ -1009,7 +1009,7 @@ msgstr "Visa status_fält"
 
 #: ../src/main-win-ui.c:289
 msgid "_Dual Pane Mode"
-msgstr "Läge med två paneler"
+msgstr "Läge med två _paneler"
 
 #: ../src/main-win-ui.c:289
 msgid "Show two panels with folder views"
@@ -1157,7 +1157,7 @@ msgstr "Välj filter"
 
 #: ../src/main-win.c:2595
 msgid "Choose a new shell pattern to show files:"
-msgstr "Ange ett nytt skalmönster för att visa filer"
+msgstr "Ange ett nytt skalmönster för att visa filer:"
 
 #. options only acceptable by first pcmanfm instance. These options are not
 #. passed through IPC
