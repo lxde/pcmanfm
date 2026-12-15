@@ -48,7 +48,7 @@ msgstr "<b>Bakgrund</b>"
 
 #: ../data/ui/desktop-pref.glade.h:3
 msgid "Wallpaper _mode:"
-msgstr "Läge för bakgrundsbild:"
+msgstr "Läge för bakgrunds_bild:"
 
 #: ../data/ui/desktop-pref.glade.h:4
 msgid "_Wallpaper:"
@@ -72,11 +72,11 @@ msgstr "<b>Text</b>"
 
 #: ../data/ui/desktop-pref.glade.h:9
 msgid "_Font of label text:"
-msgstr "Teckensnitt _för ettikettext:"
+msgstr "Teckensnitt för text under _ikonerna:"
 
 #: ../data/ui/desktop-pref.glade.h:10
 msgid "C_olor of label text:"
-msgstr "_Färg på ettikettext:"
+msgstr "Färg på text under _ikonerna:"
 
 #: ../data/ui/desktop-pref.glade.h:11
 msgid "Color of _shadow:"
@@ -112,7 +112,7 @@ msgstr "Skrivbor_dsikoner"
 
 #: ../data/ui/desktop-pref.glade.h:19
 msgid "_Show menus provided by window managers when desktop is clicked"
-msgstr "Vi_sa menyer från fönsterhanteraren när skrivbordet klickas"
+msgstr "Vi_sa menyer från fönsterhanteraren när du klickar på skrivbordet"
 
 #: ../data/ui/desktop-pref.glade.h:20
 msgid "_Use desktop as a folder (show icons on it) by path:"
@@ -134,7 +134,7 @@ msgstr "Ange skrivbordsmapp"
 
 #: ../data/ui/desktop-pref.glade.h:24
 msgid "_Open folders from desktop in new window"
-msgstr "_Öppna kataloger från skrivbordet i ett nytt fönster"
+msgstr "Ö_ppna kataloger från skrivbordet i ett nytt fönster"
 
 #: ../data/ui/desktop-pref.glade.h:25
 msgid "Ad_vanced"
@@ -189,22 +189,21 @@ msgid "<b>Behavior</b>"
 msgstr "<b>Beteende</b>"
 
 #: ../data/ui/pref.glade.h:6
-#, fuzzy
 #| msgid "_Open files with single click"
 msgid "_Open files with a single left-click"
-msgstr "_Öppna filer med enkelklick"
+msgstr "Ö_ppna filer med ett vänsterklick"
 
 #: ../data/ui/pref.glade.h:7
-#, fuzzy
 #| msgid "Delay of auto-selection in single click mode (0 to disable)"
 msgid "Delay of auto-selection in single left-click mode (0 to disable)"
-msgstr "Fördröjning innan val i singelklick-läget (0 för att avaktivera)"
+msgstr ""
+"Fördröjning före automatiskt val vid enkelklick med vänsterknappen (0 för "
+"att inaktivera)"
 
 #: ../data/ui/pref.glade.h:8
-#, fuzzy
 #| msgid "_Open files with single click"
 msgid "O_pen files with a single middle-click"
-msgstr "_Öppna filer med enkelklick"
+msgstr "Öpp_na filer med ett mittenklick"
 
 #: ../data/ui/pref.glade.h:9
 msgid "Co_nfirm before deleting files"
@@ -219,8 +218,8 @@ msgstr ""
 #: ../data/ui/pref.glade.h:11
 msgid "_Erase files on removable media instead of \"trash can\" creation"
 msgstr ""
-"Rad_era filer på flyttbart media istället för att flytta till \"papperskorgen"
-"\""
+"Rad_era filer på flyttbara medier i stället för att flytta dem till "
+"papperskorgen"
 
 #: ../data/ui/pref.glade.h:12
 msgid "Confi_rm before moving files into \"trash can\""
@@ -240,8 +239,7 @@ msgstr "Standardå_tgärd för släpp:"
 
 #: ../data/ui/pref.glade.h:16
 msgid "\"_Smart shortcut\" auto-action on drop to Desktop folder"
-msgstr ""
-"_Automatiskt åtgärd vid drag-och-släpp på skrivbordet för \"smart genväg\""
+msgstr "Automatisk åtgärd för ”_smart genväg” vid släpp i skrivbordsmappen"
 
 #: ../data/ui/pref.glade.h:17
 msgid ""
@@ -251,8 +249,7 @@ msgid ""
 "- other files (e.g. on removable media) will be copied\n"
 "- for some external URI a shortcut will be created"
 msgstr ""
-"Om detta aktiveras kommer den automatiska åtgärden vid drag-och-släpp på "
-"skrivbordet att vara:\n"
+"Om detta aktiveras kommer den automatiska åtgärden vid drag-och-släpp på skrivbordet att vara:\n"
 "- filer i hemkatalogen skapar en symbolisk länk\n"
 "- filer på samma filsystem kommer att flyttas\n"
 "- andra filer (exempelvis från flyttbart media) kommer att kopieras\n"
@@ -264,7 +261,8 @@ msgstr "Vik _ut flik när filer dras till flikknappen"
 
 #: ../data/ui/pref.glade.h:23
 msgid "_Focus previous folder after coming to its parent"
-msgstr "Sätt _fokus på föregående katalog vid travesring uppåt i hierakin"
+msgstr ""
+"Sätt _fokus på föregående mapp när du går upp till dess överordnade mapp"
 
 #: ../data/ui/pref.glade.h:24
 msgid "<b>Default View</b>"
@@ -292,11 +290,11 @@ msgstr "Storlek på små _ikoner:"
 
 #: ../data/ui/pref.glade.h:30
 msgid "Size of _thumbnails:"
-msgstr "Storlek på _tumnagelikoner:"
+msgstr "Storlek på _miniatyrbilder:"
 
 #: ../data/ui/pref.glade.h:31
 msgid "Size of side _pane icons:"
-msgstr "Storlek på ikoner i sido_panel:"
+msgstr "Storlek på ikoner i sido_panelen:"
 
 #: ../data/ui/pref.glade.h:32
 msgid "_Show thumbnails of files"
@@ -316,11 +314,11 @@ msgstr "<b>Användargränssnitt</b>"
 
 #: ../data/ui/pref.glade.h:36
 msgid "Us_e SI decimal prefixes instead of IEC binary prefixes"
-msgstr "Använd SI-pr_efix istället för IEC-binär-prefix"
+msgstr "Använd decimala SI-prefix i stället för binära IEC-prefix"
 
 #: ../data/ui/pref.glade.h:37
 msgid "Show _date as YYYY-MM-DD instead of in locale format"
-msgstr ""
+msgstr "Visa _datum som YYYY-MM-DD i stället för i det lokala formatet"
 
 #: ../data/ui/pref.glade.h:38
 msgid "Treat backup files as _hidden"
@@ -328,11 +326,11 @@ msgstr "_Hantera säkerhetskopior som dolda filer"
 
 #: ../data/ui/pref.glade.h:39
 msgid "Al_ways show full file names"
-msgstr "Visa alltid _flikfältet hela filnamnet"
+msgstr "Visa alltid hela filnamn"
 
 #: ../data/ui/pref.glade.h:40
 msgid "Show icons of hidden _files shadowed"
-msgstr "Visa ikoner för gömda _filer"
+msgstr "Visa nedtonade ikoner för dolda _filer"
 
 #: ../data/ui/pref.glade.h:41
 msgid "_Display"
@@ -348,7 +346,7 @@ msgstr "Visa a_lltid flikfältet"
 
 #: ../data/ui/pref.glade.h:44
 msgid "_Maximum width of tab label:"
-msgstr "_Maximal bredd för flik-ettikett:"
+msgstr "_Maximal bredd på flikens text:"
 
 #. Use genitive case here, context is: width is XXX characters
 #: ../data/ui/pref.glade.h:46
@@ -361,11 +359,11 @@ msgstr "<b>Katalogträd</b>"
 
 #: ../data/ui/pref.glade.h:48
 msgid "Hide e_xpander on empty or locked folder"
-msgstr "Dölj e_xpanderare för tom eller låst katalog"
+msgstr "Dölj expanderingen för tomma eller låsta mappar"
 
 #: ../data/ui/pref.glade.h:49
 msgid "<b>Show in Places:</b>"
-msgstr "<b>Visa i Platser</b>"
+msgstr "<b>Visa i Platser:</b>"
 
 #: ../data/ui/pref.glade.h:50
 msgid "_Home Folder"
@@ -426,7 +424,9 @@ msgstr "_Radera valda"
 
 #: ../data/ui/pref.glade.h:64
 msgid "_Open mounted removable media in new tab instead of new window"
-msgstr "_Öppna monterad flyttbart media i ny flik istället för i nytt fönster"
+msgstr ""
+"Ö_ppna monterade flyttbara medier i en ny flik i stället för i ett nytt "
+"fönster"
 
 #: ../data/ui/pref.glade.h:65
 msgid "When removable medium unmounted:"
@@ -495,14 +495,11 @@ msgstr "_Använd notifiering vid programstart som standard"
 
 #: ../data/ui/pref.glade.h:82
 msgid ""
-"If checked then use Startup Notify for application if another not stated "
-"explicitly.\n"
+"If checked then use Startup Notify for application if another not stated explicitly.\n"
 "If unchecked then use Startup Notify only if that is defined for application."
 msgstr ""
-"Om detta väljs kommer notifiering vid programstart att användas om inget "
-"annat har angivits explicit.\n"
-"Om detta inte väljs kommer notifiering vid programstart endast att användas "
-"om det är angivet för programmet."
+"Om detta väljs används notifiering vid programstart om inget annat uttryckligen har angetts.\n"
+"Om detta inte väljs används notifiering vid programstart endast om det har angetts för programmet."
 
 #: ../data/ui/pref.glade.h:84
 msgid "D_efer test for content type on folder loading"
@@ -558,7 +555,7 @@ msgstr "Kompakt vy"
 
 #: ../data/ui/pref.glade.h:99
 msgid "Thumbnail view"
-msgstr "Tumnagelvy"
+msgstr "Miniatyrvy"
 
 #: ../data/ui/pref.glade.h:100
 msgid "Detailed list view"
@@ -694,9 +691,8 @@ msgid "_New Window"
 msgstr "_Nytt fönster"
 
 #: ../src/main-win-ui.c:191
-#, fuzzy
 msgid "Open new file manager window"
-msgstr "Öppna i filhanterare"
+msgstr "Öppna ett nytt filhanterarfönster"
 
 #: ../src/main-win-ui.c:192
 msgid "New T_ab"
@@ -812,10 +808,9 @@ msgid "S_ort Files"
 msgstr "S_ortera filer"
 
 #: ../src/main-win-ui.c:224
-#, fuzzy
 #| msgid "_Zoom In"
 msgid "Zoom _In"
-msgstr "_Zooma in"
+msgstr "Zooma _in"
 
 #: ../src/main-win-ui.c:225
 msgid "Zoom O_ut"
@@ -883,7 +878,7 @@ msgstr "Öppna papperskorgen"
 
 #: ../src/main-win-ui.c:240
 msgid "Filesyste_m Root"
-msgstr "_Filsystemsrot"
+msgstr "Filsystemets _rot"
 
 #: ../src/main-win-ui.c:240
 msgid "Go fo filesystem root"
@@ -896,7 +891,7 @@ msgstr "Progr_am"
 
 #: ../src/main-win-ui.c:241
 msgid "Go to root of applications menu folder"
-msgstr "Gå till toppen på applikationsmappen"
+msgstr "Gå till programmenyns rotmapp"
 
 #: ../src/main-win-ui.c:242
 msgid "Go to list of devices connected to the computer"
@@ -924,7 +919,7 @@ msgstr "Öppna ett fönster för att välja fjärrplats"
 
 #: ../src/main-win-ui.c:246
 msgid "Go to the path in the location bar"
-msgstr "Ladda sökvägen i platsfältet"
+msgstr "Gå till sökvägen i adressfältet"
 
 #: ../src/main-win-ui.c:247
 msgid "_Bookmarks"
@@ -948,7 +943,7 @@ msgstr "Öppna aktuell mapp i _terminal"
 
 #: ../src/main-win-ui.c:252
 msgid "Fin_d Files..."
-msgstr "_Sök efter filer"
+msgstr "S_ök efter filer…"
 
 #: ../src/main-win-ui.c:252
 msgid "Open search dialog"
@@ -958,14 +953,15 @@ msgstr "Öppna sökdialog"
 msgid "_Run a Command in Current Folder..."
 msgstr "_Kör kommando i aktuell katalog..."
 
-#. Note to translators: "Mingle..." means "Do not put folders before files" but make the translation as short as possible, please!
+#. Note to translators: "Mingle..." means "Do not put folders before files"
+#. but make the translation as short as possible, please!
 #: ../src/main-win-ui.c:272
 msgid "Mingle _Files and Folders"
 msgstr "Låt _filer och kataloger blandas"
 
 #: ../src/main-win-ui.c:275
 msgid "_Ignore Name Case"
-msgstr "_Ignorera skiftlägesskillnad"
+msgstr "_Ignorera skillnad mellan stora och små bokstäver"
 
 #: ../src/main-win-ui.c:277
 msgid "Sho_w Hidden"
@@ -1011,7 +1007,7 @@ msgstr "Visa status_fält"
 
 #: ../src/main-win-ui.c:289
 msgid "_Dual Pane Mode"
-msgstr "Dubbelvy"
+msgstr "Läge med två _paneler"
 
 #: ../src/main-win-ui.c:289
 msgid "Show two panels with folder views"
@@ -1031,7 +1027,7 @@ msgstr "_Kompakt vy"
 
 #: ../src/main-win-ui.c:298
 msgid "_Thumbnail View"
-msgstr "_Tumnagelvy"
+msgstr "_Miniatyrvy"
 
 #: ../src/main-win-ui.c:299
 msgid "Detailed _List View"
@@ -1136,7 +1132,7 @@ msgstr "Ange ett kommando att köra:"
 
 #: ../src/main-win.c:1235
 msgid "Current folder is inaccessible"
-msgstr "Aktuell katalog kan inte kommas åt"
+msgstr "Det går inte att komma åt den aktuella mappen"
 
 #: ../src/main-win.c:1837
 #, c-format
@@ -1159,9 +1155,10 @@ msgstr "Välj filter"
 
 #: ../src/main-win.c:2595
 msgid "Choose a new shell pattern to show files:"
-msgstr "Ange nytt skalmönster för att visa filer:"
+msgstr "Ange ett nytt skalmönster för att visa filer:"
 
-#. options only acceptable by first pcmanfm instance. These options are not passed through IPC
+#. options only acceptable by first pcmanfm instance. These options are not
+#. passed through IPC
 #: ../src/pcmanfm.c:79
 msgid "Name of configuration profile"
 msgstr "Namn för inställningsprofil"
@@ -1178,7 +1175,8 @@ msgstr "Kör PCManFM som en bakgrundsprocess"
 msgid "No function. Just to be compatible with nautilus"
 msgstr "Har ingen funktion. Endast för att vara kompatibel med Nautilus"
 
-#. options that are acceptable for every instance of pcmanfm and will be passed through IPC.
+#. options that are acceptable for every instance of pcmanfm and will be
+#. passed through IPC.
 #: ../src/pcmanfm.c:84
 msgid "Launch desktop manager"
 msgstr "Starta skrivbordshanterare"
@@ -1207,11 +1205,11 @@ msgstr "FIL"
 #. don't translate list of modes in description, please
 #: ../src/pcmanfm.c:90
 msgid ""
-"Set mode of desktop wallpaper. MODE=(color|stretch|fit|crop|center|tile|"
-"screen)"
+"Set mode of desktop wallpaper. "
+"MODE=(color|stretch|fit|crop|center|tile|screen)"
 msgstr ""
-"Ange visningsläge för skrivbordsbakgrund. LÄGE=(color|stretch|fit|center|"
-"tile|screen)"
+"Ange skrivbordsbildens läge. "
+"MODE=(color|stretch|fit|crop|center|tile|screen)"
 
 #: ../src/pcmanfm.c:90
 msgid "MODE"
@@ -1263,14 +1261,14 @@ msgstr "Öppna i ny _flik"
 #: ../src/tab-page.c:379
 #, c-format
 msgid "\"%s\" (%s) %s"
-msgstr ""
+msgstr "”%s” (%s) %s"
 
 #. Note to translators: this is the information (name, type)
 #. about the selected file in the status bar
 #: ../src/tab-page.c:388
 #, c-format
 msgid "\"%s\" %s"
-msgstr ""
+msgstr "”%s” %s"
 
 #: ../src/tab-page.c:416
 #, c-format
@@ -1282,7 +1280,7 @@ msgstr[1] "%d objekt markerade"
 #: ../src/tab-page.c:746
 #, c-format
 msgid "Free space: %s (Total: %s)"
-msgstr "Ledigt utrymme: %s (Totalt: %s )"
+msgstr "Ledigt utrymme: %s (totalt: %s)"
 
 #: ../src/tab-page.c:766
 #, c-format
@@ -1400,12 +1398,10 @@ msgstr "Ändra bakgrundsbild och hur skrivbordshanteraren beter sig"
 #~ msgstr "_Papperskorg"
 
 #~ msgid ""
-#~ "Examples: \"xterm -e %s\" for terminal or \"gksu %s\" for switching "
-#~ "user.\n"
+#~ "Examples: \"xterm -e %s\" for terminal or \"gksu %s\" for switching user.\n"
 #~ "%s = the command line you want to execute with terminal or su."
 #~ msgstr ""
-#~ "Exempel: \"xterm -e %s\" för terminal eller \"gksu %s\" för att byta "
-#~ "användare.\n"
+#~ "Exempel: \"xterm -e %s\" för terminal eller \"gksu %s\" för att byta användare.\n"
 #~ "%s = kommandoraden som du vill köra med terminal eller su."
 
 #~ msgid "Previous Folder"
@@ -1522,8 +1518,8 @@ msgstr "Ändra bakgrundsbild och hur skrivbordshanteraren beter sig"
 #~ msgstr "Öppnas i terminal"
 
 #~ msgid ""
-#~ "Please choose an application from following lists or enter the command "
-#~ "line by hand:"
+#~ "Please choose an application from following lists or enter the command line "
+#~ "by hand:"
 #~ msgstr ""
 #~ "Välj ett program från följande listor eller ange manuellt ett kommando:"
 
